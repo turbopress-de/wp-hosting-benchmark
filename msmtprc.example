@@ -1,0 +1,23 @@
+# Vorlage fuer ~/.msmtprc auf der Mess-Station (NICHT im Repo mit echten Werten).
+# Nach dem Ausfuellen:  cp msmtprc.example ~/.msmtprc && chmod 600 ~/.msmtprc
+#
+# msmtp als Relay-Client gegen ein eigenes Postfach. Der Cloud-Anbieter der Messstation blockt Port 25
+# ausgehend -> Submission-Port des turbopress-Mailservers nutzen (587 STARTTLS,
+# Alternative 465 SMTPS, siehe unten).
+defaults
+tls on
+tls_starttls on
+logfile ~/.msmtp.log
+
+account turbopress
+host           mail.example.invalid
+port       587
+from       <ABSENDERADRESSE, z.B. benchmark@deine-turbopress-domain>
+auth       on
+user       <SMTP-BENUTZER, meist die volle Mailadresse des Postfachs>
+password   <POSTFACH-PASSWORT>
+# Variante SMTPS statt STARTTLS: die beiden Zeilen oben ersetzen durch
+#   port 465
+#   tls_starttls off
+
+account default : turbopress

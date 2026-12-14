@@ -1,0 +1,33 @@
+{
+  "ts_iso": "2026-10-05T06:31:07Z",
+  "phase": "woo",
+  "scenario": "default",
+  "targets": {
+    "h1": {
+      "checked": true,
+      "findings": [],
+      "note": null,
+      "reference_ts": "2026-09-28T18:07:04Z"
+    },
+    "h2": {
+      "checked": true,
+      "findings": [],
+      "note": null,
+      "reference_ts": "2026-09-28T18:10:45Z"
+    },
+    "h3": {
+      "checked": true,
+      "findings": [],
+      "note": null,
+      "reference_ts": "2026-09-28T20:00:54Z"
+    },
+    "h4": {
+      "checked": true,
+      "findings": [],
+      "note": null,
+      "reference_ts": "2026-09-28T18:20:30Z"
+    }
+  },
+  "drift": false,
+  "unchecked": []
+}

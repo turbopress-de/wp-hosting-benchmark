@@ -1,0 +1,5 @@
+# Vorlage fuer ~/.config/wpb-report.conf (NICHT im Repo mit echten Werten).
+# Nach dem Ausfuellen:  mkdir -p ~/.config && cp wpb-report.conf.example ~/.config/wpb-report.conf
+MAIL_TO="<EMPFAENGER, dein Postfach fuer die Reports>"
+MAIL_FROM="<ABSENDER, identisch zum 'from' in ~/.msmtprc>"
+MSMTP_ACCOUNT="turbopress"

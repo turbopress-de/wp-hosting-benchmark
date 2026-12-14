@@ -1,0 +1,8 @@
+[Unit]
+Description=wp-hosting-benchmark taeglicher Mailreport (Vortag, nur lokale CSVs)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/wp-hosting-benchmark
+ExecStart=%h/wp-hosting-benchmark/report_daily.sh

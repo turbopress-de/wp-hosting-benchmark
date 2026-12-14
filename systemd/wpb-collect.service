@@ -1,0 +1,12 @@
+[Unit]
+Description=wp-hosting-benchmark collect (alle vier Ziele, woo, default)
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/wp-hosting-benchmark
+# Eine gemeinsame run-id je Runde; die vier Ziele werden SEQUENZIELL gemessen
+# (nicht parallel — parallel maesse die Bandbreite der Station, nicht die
+# Ziele). `|| true` je Ziel: ein haengendes Ziel bricht die Runde nicht ab, sein
+# Ausfall wird als Luecke im taeglichen Report sichtbar.
+ExecStart=/bin/bash -c 'RID=$(date -u +%%Y%%m%%dT%%H%%M%%SZ); for t in h1 h2 h3 h4; do %h/wp-hosting-benchmark/collect.sh --phase=woo --target=$t --scenario=default --run-id="$RID" || true; done'

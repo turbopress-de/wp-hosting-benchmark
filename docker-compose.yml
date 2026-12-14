@@ -1,0 +1,163 @@
+# Lokale WP-Fixture fuer Entwicklung und Test von provision.sh.
+#
+# Bewusst NICHT als Messziel gedacht: Docker-Desktop-Dateisystem und
+# Host-Ressourcen verfaelschen Latenzen. Die Fixture existiert, damit der
+# Provisionierungsablauf ohne Zugriff auf einen Hoster durchgetestet werden kann.
+#
+# Alle Ports sind an 127.0.0.1 gebunden — die Fixture ist nach aussen nicht
+# erreichbar.
+#
+# Image-Tags sind gepinnt (Invariante: Identitaet der Installationen). Nach dem
+# ersten erfolgreichen Lauf sollten sie auf Digests umgestellt werden:
+#   docker compose images --quiet | xargs docker inspect -f '{{index .RepoDigests 0}}'
+
+name: wp-hosting-benchmark
+
+services:
+  db:
+    image: mariadb:11.4
+    restart: "no"          # kein Autostart: die Fixture wird nur fuer
+                           # provision.sh gebraucht und soll nicht im
+                           # Hintergrund mitlaufen. Start bei Bedarf mit
+                           # docker compose up -d
+    environment:
+      MARIADB_DATABASE: wordpress
+      MARIADB_USER: wordpress
+      MARIADB_PASSWORD: wordpress
+      MARIADB_ROOT_PASSWORD: root
+      # Deterministische Sortierung/Zeitzone: sonst weicht der DB-Dump
+      # zwischen Umgebungen ab und die Checksumme wird wertlos.
+      TZ: UTC
+    command: >-
+      --character-set-server=utf8mb4
+      --collation-server=utf8mb4_unicode_ci
+      --default-time-zone=+00:00
+      --skip-name-resolve
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+
+  # Objektcache-Backend fuer die Fixture. Ohne ihn liesse sich der
+  # Objektcache-Pfad von apply_host_defaults.sh lokal nicht testen — und genau
+  # dort steckt das groesste Risiko (stiller Fallback auf keinen Cache).
+  # Der Socket liegt in einem gemeinsamen Volume, damit Apache und WP-CLI ihn
+  # unter demselben Pfad sehen wie ein Hoster ihn bereitstellen wuerde.
+  redis:
+    image: redis:7.4-alpine
+    restart: "no"          # kein Autostart: die Fixture wird nur fuer
+                           # provision.sh gebraucht und soll nicht im
+                           # Hintergrund mitlaufen. Start bei Bedarf mit
+                           # docker compose up -d
+    command: >-
+      redis-server
+      --unixsocket /data/redis.sock
+      --unixsocketperm 777
+      --save ""
+      --appendonly no
+    # Das Volume haengt an /data, nicht an /sock: /data existiert im Image und
+    # gehoert dem User redis. Ein leeres Named Volume uebernimmt die Rechte des
+    # ueberdeckten Verzeichnisses — an einem frei erfundenen Pfad waere es
+    # root:root, und redis koennte den Socket nicht anlegen
+    # ("bind: Permission denied"). Die WP-Container haengen dasselbe Volume
+    # unter /sock ein und sehen denselben Socket.
+    volumes:
+      - redis_sock:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "-s", "/data/redis.sock", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  wordpress:
+    # Offizielles Image plus PHP-Redis-Erweiterung, siehe docker/redis-ext.Dockerfile.
+    build:
+      context: ./docker
+      dockerfile: redis-ext.Dockerfile
+      args:
+        BASE: wordpress:7.1-php8.3-apache
+    image: wpb-wordpress:7.1-php8.3-apache-redis
+    restart: "no"          # kein Autostart: die Fixture wird nur fuer
+                           # provision.sh gebraucht und soll nicht im
+                           # Hintergrund mitlaufen. Start bei Bedarf mit
+                           # docker compose up -d
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8080:80"
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_TABLE_PREFIX: wp_
+      WORDPRESS_CONFIG_EXTRA: |
+        define('WP_DEBUG', false);
+        define('DISALLOW_FILE_MODS', true);
+        define('AUTOMATIC_UPDATER_DISABLED', true);
+        define('DISABLE_WP_CRON', true);
+        define('WP_ENVIRONMENT_TYPE', 'local');
+    volumes:
+      - wp_data:/var/www/html
+      - ./fixtures:/fixtures:ro
+      - ./config:/config:ro
+      - redis_sock:/sock
+      # Laesst Apache zusaetzlich auf 8080 lauschen, damit die Fixture sich
+      # selbst unter ihrer siteurl (http://localhost:8080) erreicht. Begruendung
+      # steht in der Datei; ohne sie scheitert jeder Loopback-Request im
+      # Container, und der Async-Runner des ActionSchedulers lief hier nie.
+      - ./docker/apache-loopback.conf:/etc/apache2/conf-enabled/zz-wpb-loopback.conf:ro
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://localhost/"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 20s
+
+  # Wird nicht von `docker compose up` gestartet, sondern per
+  #   docker compose run --rm wpcli wp <befehl>
+  # aufgerufen. provision.sh macht genau das.
+  wpcli:
+    build:
+      context: ./docker
+      dockerfile: redis-ext.Dockerfile
+      args:
+        BASE: wordpress:cli-php8.3
+        BASE_USER: www-data
+    image: wpb-wordpress:cli-php8.3-redis
+    profiles: ["tools"]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      WORDPRESS_DB_HOST: db:3306
+      WORDPRESS_DB_NAME: wordpress
+      WORDPRESS_DB_USER: wordpress
+      WORDPRESS_DB_PASSWORD: wordpress
+      WORDPRESS_TABLE_PREFIX: wp_
+      # Ohne beschreibbares HOME scheitert der WP-CLI-Cache ("Failed to create
+      # directory '/.wp-cli/cache/'") und jeder Lauf laedt Core und Plugins neu.
+      HOME: /tmp
+    volumes:
+      - wp_data:/var/www/html
+      - ./fixtures:/fixtures:ro
+      - ./config:/config:ro
+      - redis_sock:/sock
+    # Das cli-Image laeuft als uid 33 (www-data) — gleiche uid wie das
+    # Apache-Image, damit erzeugte Dateien nicht dem falschen User gehoeren.
+    user: "33:33"
+    working_dir: /var/www/html
+    entrypoint: ["wp", "--path=/var/www/html"]
+    command: ["--info"]
+
+volumes:
+  db_data:
+  wp_data:
+  redis_sock:

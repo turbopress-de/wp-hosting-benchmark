@@ -1,0 +1,22 @@
+key,value,source
+memory_limit,1024M,plan
+max_execution_time,60,plan
+post_max_size,512M,plan
+upload_max_filesize,512M,plan
+max_input_vars,5000,plan
+disable_functions,opcache_get_status,plan
+opcache.enable,1,php-default
+opcache.memory_consumption,128,php-default
+opcache.max_accelerated_files,10000,php-default
+opcache.jit,disable,php-default
+opcache.jit_buffer_size,64M,php-default
+opcache.interned_strings_buffer,8,php-default
+opcache.revalidate_freq,2,php-default
+opcache.validate_timestamps,1,php-default
+realpath_cache_size,4096K,php-default
+realpath_cache_ttl,120,php-default
+php_version,8.5.10,server
+php_handler,plesk-php85-fastcgi (LSAPI),plan
+web_server,LiteSpeed 6.3.5 Enterprise,server
+PHP_LSAPI_CHILDREN,35,httpd_config.xml
+extMaxIdleTime,300,httpd_config.xml

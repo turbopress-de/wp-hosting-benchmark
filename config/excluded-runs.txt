@@ -1,0 +1,11 @@
+# run_ids, die von der Auswertung ausgeschlossen werden.
+# Eine run_id je Zeile, optional gefolgt von Tab und Begruendung.
+#
+# Dies ist der EINZIGE zulaessige Weg, einen Lauf nachtraeglich auszuschliessen.
+# Rohdaten werden nie angefasst (Invariante 3): kein Sortieren, kein
+# Bearbeiten, kein Entfernen von Zeilen. Ein Lauf, der hier steht, bleibt in
+# data/raw/ stehen und ist damit nachvollziehbar — anders als eine geloeschte
+# Zeile, die niemandem mehr auffaellt.
+#
+# Beispiel:
+# 20260827T130532Z	Hoster hatte waehrend des Laufs eine Stoerung, Statusseite belegt

@@ -1,0 +1,7 @@
+key,value
+wp_version,7.1
+php_version,8.5.9
+cache_type,Unknown
+object_cache_dropin,yes
+advanced_cache_dropin,no
+table_prefix_random,yes

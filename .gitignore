@@ -1,0 +1,16 @@
+# Zugangsdaten und lokale Konfiguration
+.env
+msmtprc
+wpb-report.conf
+
+# Erzeugte Ergebnisse, entstehen mit report.py und plots.py neu.
+# Die Auswertung nach Plan liegt versioniert bei (data/derived/auswertung/).
+data/derived/*
+!data/derived/auswertung/
+
+# Testdaten von wordpress.org, Download und Pruefsumme siehe README
+fixtures/themeunittestdata.wordpress.xml
+
+__pycache__/
+.venv/
+.DS_Store

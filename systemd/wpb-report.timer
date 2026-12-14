@@ -1,0 +1,10 @@
+[Unit]
+Description=wp-hosting-benchmark Mailreport taeglich 06:30 UTC
+
+[Timer]
+OnCalendar=*-*-* 06:30:00 UTC
+Persistent=true
+Unit=wpb-report.service
+
+[Install]
+WantedBy=timers.target

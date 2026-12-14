@@ -1,0 +1,21 @@
+# Mess-URLs der Phase woo. Format siehe urls-blog.txt.
+#
+# Enthaelt die blog-URLs und zusaetzlich die Shop-Pfade. Der Produkt-Slug
+# stammt aus dem deterministischen Seed (fixtures/seed-woo.php erzeugt
+# "Benchmark Produkt 0001" -> benchmark-produkt-0001) und ist damit auf allen
+# vier Zielen gleich.
+#
+# cart und checkout werden mit GEFUELLTEM Warenkorb gemessen. Leer rendern sie
+# nur eine Hinweisseite ohne Produktabfragen — /checkout/ antwortet anonym und
+# leer sogar mit 302. Gemessen waere dann eine Weiterleitung, nicht der Shop.
+home	/	anon	no
+single	/template-sticky/	anon	no
+archive	/category/classic/	anon	no
+feed	/feed/	anon	no
+admin	/wp-admin/	admin	no
+shop	/shop/	anon	no
+product	/product/benchmark-produkt-0001/	anon	no
+product_cat	/product-category/zubehoer/	anon	no
+cart	/cart/	anon	yes
+checkout	/checkout/	anon	yes
+my_account	/my-account/	admin	no

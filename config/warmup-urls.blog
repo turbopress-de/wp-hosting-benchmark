@@ -1,0 +1,7 @@
+# Aufwaerm-URLs der Phase blog, eine pro Zeile, relativ zur Basis-URL.
+# Beim allerersten Aufruf legt WordPress Dinge nach an (Block-Themes einen
+# wp_navigation-Post, dazu Options wie current_theme_supports_woocommerce).
+# provision.sh ruft diese Liste einmal ab, damit alle Ziele im selben Zustand
+# in die Messung gehen — und damit der einmalige Schreibaufwand nicht in der
+# ersten Messreihe landet.
+/

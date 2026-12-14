@@ -1,0 +1,13 @@
+[Unit]
+Description=wp-hosting-benchmark collect alle 15 Minuten
+
+[Timer]
+# 2 min nach Boot die erste Runde, danach alle 15 Minuten seit der letzten
+# Aktivierung des Service. AccuracySec eng, damit die Runden nicht verrutschen.
+OnBootSec=2min
+OnUnitActiveSec=15min
+AccuracySec=10s
+Unit=wpb-collect.service
+
+[Install]
+WantedBy=timers.target

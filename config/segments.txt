@@ -1,0 +1,17 @@
+# Segmentgrenzen fuer die Auswertung (docs/auswertungsplan.md, Abschnitt 8.1).
+#
+# Jede von der Drift-Erkennung gemeldete Aenderung am Auslieferungszustand
+# teilt die Reihe des betroffenen Ziels in Segmente. Berichtet werden das volle
+# Fenster als Hauptwert UND jedes Segment einzeln.
+#
+# Format, tabgetrennt wie config/excluded-runs.txt:
+#   <host_key>	<zeitpunkt UTC>	<grund>
+#
+# Der Zeitpunkt ist der Beginn des NEUEN Segments. Ein Ziel ohne Eintrag hat
+# genau ein Segment ueber das volle Fenster.
+#
+# Nachtraege nur mit belegtem Vorfall — ein Segment ohne Beleg waere eine
+# nachtraeglich gewaehlte Teilmenge, und genau das soll der Plan ausschliessen.
+
+h4	2026-09-24T04:17:30Z	Imunify-Security-Plugin flottenweit automatisch ausgerollt (Imunify360), erkannt durch die Drift-Pruefung
+h4	2026-09-29T01:35:49Z	PHP 8.5.10 -> 8.5.11 (plesk-php85, naechtliches Paket-Update des Knotens). Zeitpunkt ist der Start des neuen lsphp-Web-Prozesses, nicht der des Paket-Upgrades (01:35:45Z) — gemessen wird der Web-Pfad

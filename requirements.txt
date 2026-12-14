@@ -1,0 +1,10 @@
+# Nur fuer plots.py. report.py kommt bewusst ohne aus: wer die Zahlen
+# nachrechnen will, soll nichts installieren muessen (siehe Kopf von report.py).
+# Die Diagramme sind Darstellung, keine Kennzahl — deshalb ist die Abhaengigkeit
+# hier zulaessig und dort nicht.
+#
+#   python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt
+#
+# Version gepinnt: ein Versionswechsel kann die Bilder veraendern, und
+# Abschnitt 12 des Auswertungsplans verlangt Reproduzierbarkeit.
+matplotlib==3.10.6

@@ -1,0 +1,43 @@
+# Auslieferungszustand, Referenzkonto h4
+# erhoben: 2026-08-27T14:25:21Z
+# vor Aufruf 1: wp litespeed-purge all
+# GET statt HEAD: LiteSpeed cached HEAD-Antworten nicht
+
+## 1. Kaltstart (Cache geleert)
+HTTP/2 200 
+content-type: text/html; charset=UTF-8
+link: <https://__SITE_URL__/index.php?rest_route=/>; rel="https://api.w.org/"
+x-litespeed-cache-control: public,max-age=604800
+x-litespeed-tag: 196_home,196_URL.6666cd76f96956469e7be39d750cc7d9,196_F,196_
+etag: "3-1787840722;;;"
+x-litespeed-cache: miss
+date: Thu, 27 Aug 2026 14:25:22 GMT
+server: LiteSpeed
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46"
+
+
+## 2. Zweiter Aufruf (Cache warm)
+HTTP/2 200 
+content-type: text/html; charset=UTF-8
+link: <https://__SITE_URL__/index.php?rest_route=/>; rel="https://api.w.org/"
+etag: "3-1787840722;;;"
+x-litespeed-cache: hit
+content-length: 69754
+date: Thu, 27 Aug 2026 14:25:25 GMT
+server: LiteSpeed
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46"
+
+
+## 3. Cache-ausgenommener Pfad
+HTTP/2 302 
+expires: Wed, 11 Jan 1984 05:00:00 GMT
+cache-control: no-cache, no-store, must-revalidate, max-age=0
+x-redirect-by: WordPress
+location: https://__SITE_URL__/wp-login.php?redirect_to=https%3A%2F%2F__SITE_URL__%2Fwp-admin%2F&reauth=1
+x-litespeed-cache-control: no-cache
+content-type: text/html; charset=UTF-8
+content-length: 0
+date: Thu, 27 Aug 2026 14:25:25 GMT
+server: LiteSpeed
+alt-svc: h3=":443"; ma=2592000, h3-29=":443"; ma=2592000, h3-Q050=":443"; ma=2592000, h3-Q046=":443"; ma=2592000, h3-Q043=":443"; ma=2592000, quic=":443"; ma=2592000; v="43,46"
+

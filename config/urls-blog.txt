@@ -1,0 +1,15 @@
+# Mess-URLs der Phase blog. Tab-getrennt:
+#   url_key<TAB>pfad<TAB>auth<TAB>cart
+#   auth: anon|admin    cart: no|yes
+#
+# Die Phase waehlt nur diese Datei aus — im Skript gibt es kein if-phase
+# (Invariante 1).
+#
+# Die Pfade mit Fixture-Bezug stammen aus der Theme Unit Test Data und sind
+# damit auf allen vier Zielen identisch: derselbe Import erzeugt dieselben
+# Slugs. Ermittelt an der Fixture, nicht geraten.
+home	/	anon	no
+single	/template-sticky/	anon	no
+archive	/category/classic/	anon	no
+feed	/feed/	anon	no
+admin	/wp-admin/	admin	no

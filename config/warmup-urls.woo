@@ -1,0 +1,7 @@
+# Aufwaerm-URLs der Phase woo, eine pro Zeile, relativ zur Basis-URL.
+# Siehe warmup-urls.blog. Die Shop-Seiten stehen hier, weil sie die URLs sind,
+# wegen denen die woo-Phase existiert.
+/
+/shop/
+/cart/
+/my-account/
