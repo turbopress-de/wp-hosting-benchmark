@@ -1,0 +1,7 @@
+ziel,gruppe,runden,a,b,p50_a_ms,p50_b_ms,diff_ms,rel_prozent,faktor,ki_lo_ms,ki_hi_ms,urteil
+h3,cachebar,665,cron,uebrige,95.90,96.30,0.40,0.42,1.00,0.10,0.90,gleichauf
+h3,nicht cachebar,665,cron,uebrige,220.95,215.90,-5.05,2.34,1.02,-9.40,-0.70,gleichauf
+h3,Kauf-Funnel,665,cron,uebrige,216.20,214.30,-1.90,0.89,1.01,-6.80,1.90,gleichauf
+h4,cachebar,665,cron,uebrige,39.40,39.40,0.00,0.00,1.00,-0.10,0.20,gleichauf
+h4,nicht cachebar,665,cron,uebrige,227.00,227.60,0.60,0.26,1.00,-0.10,1.50,gleichauf
+h4,Kauf-Funnel,665,cron,uebrige,219.10,219.75,0.65,0.30,1.00,0.00,1.30,gleichauf

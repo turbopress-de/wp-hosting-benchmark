@@ -1,0 +1,193 @@
+gruppe,stunde_utc,host_key,p50_ms,p95_ms,n
+cachebar,00,h1,82.50,194.20,560
+cachebar,00,h2,160.30,276.41,560
+cachebar,00,h3,95.10,100.30,560
+cachebar,00,h4,39.90,63.71,560
+cachebar,01,h1,80.45,200.53,560
+cachebar,01,h2,163.60,276.21,560
+cachebar,01,h3,95.20,100.51,560
+cachebar,01,h4,39.80,63.50,560
+cachebar,02,h1,81.10,193.41,560
+cachebar,02,h2,161.40,272.81,560
+cachebar,02,h3,414.95,464.81,560
+cachebar,02,h4,40.30,64.50,560
+cachebar,03,h1,81.80,197.03,560
+cachebar,03,h2,163.40,274.00,560
+cachebar,03,h3,173.40,458.62,560
+cachebar,03,h4,40.05,65.00,560
+cachebar,04,h1,81.30,193.93,560
+cachebar,04,h2,160.60,266.31,559
+cachebar,04,h3,95.40,99.80,560
+cachebar,04,h4,40.10,64.30,560
+cachebar,05,h1,82.25,220.61,560
+cachebar,05,h2,160.40,268.62,558
+cachebar,05,h3,95.25,100.20,560
+cachebar,05,h4,40.00,66.20,560
+cachebar,06,h1,83.80,202.21,560
+cachebar,06,h2,161.85,268.31,560
+cachebar,06,h3,94.90,101.11,560
+cachebar,06,h4,39.80,65.71,560
+cachebar,07,h1,82.35,192.01,560
+cachebar,07,h2,161.85,269.92,560
+cachebar,07,h3,95.50,100.70,560
+cachebar,07,h4,39.80,67.20,560
+cachebar,08,h1,83.60,191.61,560
+cachebar,08,h2,162.50,271.94,560
+cachebar,08,h3,95.45,101.70,560
+cachebar,08,h4,40.30,68.11,560
+cachebar,09,h1,81.70,186.44,560
+cachebar,09,h2,161.35,270.70,560
+cachebar,09,h3,95.80,101.91,560
+cachebar,09,h4,40.00,67.00,560
+cachebar,10,h1,85.25,389.20,560
+cachebar,10,h2,160.85,266.71,560
+cachebar,10,h3,95.80,101.80,560
+cachebar,10,h4,40.40,68.52,560
+cachebar,11,h1,81.45,190.27,560
+cachebar,11,h2,159.50,266.58,559
+cachebar,11,h3,95.50,101.00,560
+cachebar,11,h4,40.00,67.90,540
+cachebar,12,h1,81.60,190.85,560
+cachebar,12,h2,161.35,266.02,540
+cachebar,12,h3,95.60,100.60,540
+cachebar,12,h4,40.30,66.70,540
+cachebar,13,h1,80.55,193.76,540
+cachebar,13,h2,161.25,272.95,540
+cachebar,13,h3,95.70,101.30,540
+cachebar,13,h4,40.80,69.10,540
+cachebar,14,h1,81.40,184.84,540
+cachebar,14,h2,161.35,268.56,560
+cachebar,14,h3,95.65,101.00,540
+cachebar,14,h4,40.30,69.10,560
+cachebar,15,h1,81.65,189.61,540
+cachebar,15,h2,162.60,262.31,540
+cachebar,15,h3,95.70,102.30,540
+cachebar,15,h4,40.50,68.01,540
+cachebar,16,h1,80.75,189.50,560
+cachebar,16,h2,160.10,264.42,539
+cachebar,16,h3,95.60,100.80,540
+cachebar,16,h4,40.60,68.41,540
+cachebar,17,h1,80.25,196.71,540
+cachebar,17,h2,161.95,268.30,540
+cachebar,17,h3,95.50,101.30,560
+cachebar,17,h4,40.20,70.80,540
+cachebar,18,h1,80.10,204.01,540
+cachebar,18,h2,162.70,271.74,540
+cachebar,18,h3,95.60,103.00,540
+cachebar,18,h4,40.30,69.21,540
+cachebar,19,h1,80.35,190.20,540
+cachebar,19,h2,162.15,268.20,540
+cachebar,19,h3,95.80,113.69,540
+cachebar,19,h4,40.30,68.10,560
+cachebar,20,h1,80.00,193.88,540
+cachebar,20,h2,160.45,272.10,560
+cachebar,20,h3,95.80,124.74,558
+cachebar,20,h4,40.40,67.50,560
+cachebar,21,h1,80.80,190.69,560
+cachebar,21,h2,160.05,261.12,560
+cachebar,21,h3,95.80,105.75,560
+cachebar,21,h4,40.40,66.81,560
+cachebar,22,h1,80.00,187.60,560
+cachebar,22,h2,160.90,266.41,560
+cachebar,22,h3,95.45,102.20,560
+cachebar,22,h4,40.40,66.10,560
+cachebar,23,h1,80.95,189.98,560
+cachebar,23,h2,161.90,271.67,560
+cachebar,23,h3,95.60,101.60,560
+cachebar,23,h4,40.40,65.20,560
+nicht cachebar,00,h1,95.20,132.51,140
+nicht cachebar,00,h2,138.40,170.46,140
+nicht cachebar,00,h3,128.25,148.37,140
+nicht cachebar,00,h4,139.75,166.81,140
+nicht cachebar,01,h1,93.85,117.86,140
+nicht cachebar,01,h2,140.45,168.44,140
+nicht cachebar,01,h3,128.20,140.78,140
+nicht cachebar,01,h4,140.20,164.04,140
+nicht cachebar,02,h1,95.65,123.23,140
+nicht cachebar,02,h2,141.10,179.00,140
+nicht cachebar,02,h3,380.85,463.30,140
+nicht cachebar,02,h4,143.05,164.44,140
+nicht cachebar,03,h1,96.00,145.40,140
+nicht cachebar,03,h2,142.15,187.91,140
+nicht cachebar,03,h3,274.10,463.39,140
+nicht cachebar,03,h4,143.95,163.52,140
+nicht cachebar,04,h1,95.20,128.61,140
+nicht cachebar,04,h2,138.80,170.03,140
+nicht cachebar,04,h3,129.05,160.56,140
+nicht cachebar,04,h4,145.15,165.65,140
+nicht cachebar,05,h1,96.45,204.41,140
+nicht cachebar,05,h2,139.70,174.27,140
+nicht cachebar,05,h3,130.45,141.16,140
+nicht cachebar,05,h4,140.15,165.03,140
+nicht cachebar,06,h1,96.25,127.42,140
+nicht cachebar,06,h2,140.05,174.16,140
+nicht cachebar,06,h3,128.70,141.03,140
+nicht cachebar,06,h4,143.85,164.92,140
+nicht cachebar,07,h1,96.05,178.99,140
+nicht cachebar,07,h2,139.65,166.04,140
+nicht cachebar,07,h3,127.70,143.56,140
+nicht cachebar,07,h4,144.65,168.98,140
+nicht cachebar,08,h1,97.10,136.47,140
+nicht cachebar,08,h2,140.35,180.31,140
+nicht cachebar,08,h3,131.70,150.48,140
+nicht cachebar,08,h4,144.80,163.33,140
+nicht cachebar,09,h1,96.30,154.64,140
+nicht cachebar,09,h2,141.30,182.42,140
+nicht cachebar,09,h3,132.70,158.11,140
+nicht cachebar,09,h4,144.55,165.21,140
+nicht cachebar,10,h1,97.40,306.47,140
+nicht cachebar,10,h2,139.85,176.60,140
+nicht cachebar,10,h3,133.80,159.89,140
+nicht cachebar,10,h4,145.25,164.52,140
+nicht cachebar,11,h1,96.50,127.61,140
+nicht cachebar,11,h2,140.30,179.05,140
+nicht cachebar,11,h3,131.75,157.85,140
+nicht cachebar,11,h4,145.10,165.82,135
+nicht cachebar,12,h1,97.95,152.44,140
+nicht cachebar,12,h2,140.20,175.36,135
+nicht cachebar,12,h3,133.00,155.40,135
+nicht cachebar,12,h4,144.10,165.19,135
+nicht cachebar,13,h1,96.90,176.20,135
+nicht cachebar,13,h2,139.90,181.53,135
+nicht cachebar,13,h3,131.10,145.82,135
+nicht cachebar,13,h4,146.00,165.46,135
+nicht cachebar,14,h1,97.30,133.95,135
+nicht cachebar,14,h2,139.45,163.98,140
+nicht cachebar,14,h3,132.80,144.82,135
+nicht cachebar,14,h4,145.55,164.51,140
+nicht cachebar,15,h1,96.60,121.32,135
+nicht cachebar,15,h2,140.00,180.72,135
+nicht cachebar,15,h3,131.20,143.12,135
+nicht cachebar,15,h4,144.70,164.09,135
+nicht cachebar,16,h1,97.80,134.42,140
+nicht cachebar,16,h2,140.00,172.31,135
+nicht cachebar,16,h3,123.60,143.86,135
+nicht cachebar,16,h4,145.60,167.48,135
+nicht cachebar,17,h1,96.20,130.68,135
+nicht cachebar,17,h2,140.70,180.08,135
+nicht cachebar,17,h3,131.75,146.86,140
+nicht cachebar,17,h4,146.40,166.42,135
+nicht cachebar,18,h1,96.10,123.92,135
+nicht cachebar,18,h2,140.60,180.44,135
+nicht cachebar,18,h3,129.70,154.72,135
+nicht cachebar,18,h4,143.70,162.26,135
+nicht cachebar,19,h1,95.90,121.56,135
+nicht cachebar,19,h2,141.00,165.20,135
+nicht cachebar,19,h3,131.90,224.94,135
+nicht cachebar,19,h4,145.15,165.11,140
+nicht cachebar,20,h1,96.40,124.90,135
+nicht cachebar,20,h2,141.20,181.14,140
+nicht cachebar,20,h3,132.80,181.33,140
+nicht cachebar,20,h4,144.90,163.18,140
+nicht cachebar,21,h1,95.70,158.44,140
+nicht cachebar,21,h2,139.20,179.82,140
+nicht cachebar,21,h3,132.20,145.92,140
+nicht cachebar,21,h4,143.90,167.25,140
+nicht cachebar,22,h1,95.30,129.36,140
+nicht cachebar,22,h2,140.65,170.66,140
+nicht cachebar,22,h3,126.30,141.60,140
+nicht cachebar,22,h4,142.20,163.52,140
+nicht cachebar,23,h1,93.45,131.39,140
+nicht cachebar,23,h2,139.45,172.11,140
+nicht cachebar,23,h3,131.85,142.04,140
+nicht cachebar,23,h4,145.00,164.42,140

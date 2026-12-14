@@ -1,0 +1,289 @@
+gruppe,stunde_utc,host_key,p50_ms,p95_ms,n
+cachebar,00,h1,71.90,177.16,945
+cachebar,00,h2,260.90,364.02,980
+cachebar,00,h3,96.00,276.44,980
+cachebar,00,h4,39.70,59.90,980
+cachebar,01,h1,71.90,121.70,945
+cachebar,01,h2,264.65,356.02,980
+cachebar,01,h3,95.90,270.81,980
+cachebar,01,h4,39.70,61.10,980
+cachebar,02,h1,71.75,138.18,980
+cachebar,02,h2,263.60,351.80,945
+cachebar,02,h3,428.00,582.97,980
+cachebar,02,h4,39.60,61.00,980
+cachebar,03,h1,71.10,118.63,980
+cachebar,03,h2,265.50,361.51,979
+cachebar,03,h3,287.95,542.92,980
+cachebar,03,h4,39.90,61.40,980
+cachebar,04,h1,71.70,177.65,980
+cachebar,04,h2,263.35,365.47,980
+cachebar,04,h3,96.10,284.12,980
+cachebar,04,h4,39.70,60.71,980
+cachebar,05,h1,72.25,177.13,980
+cachebar,05,h2,262.50,364.22,977
+cachebar,05,h3,96.00,278.12,980
+cachebar,05,h4,39.40,60.80,980
+cachebar,06,h1,72.90,180.20,980
+cachebar,06,h2,261.70,356.03,980
+cachebar,06,h3,96.00,280.91,980
+cachebar,06,h4,39.40,61.90,980
+cachebar,07,h1,72.40,180.01,980
+cachebar,07,h2,262.40,355.20,979
+cachebar,07,h3,96.05,281.72,980
+cachebar,07,h4,39.25,62.00,980
+cachebar,08,h1,72.85,182.61,980
+cachebar,08,h2,260.60,359.57,979
+cachebar,08,h3,96.20,284.23,980
+cachebar,08,h4,39.40,62.10,980
+cachebar,09,h1,72.85,184.22,980
+cachebar,09,h2,261.40,357.41,979
+cachebar,09,h3,96.20,294.33,980
+cachebar,09,h4,39.50,64.41,980
+cachebar,10,h1,73.15,180.21,980
+cachebar,10,h2,263.10,362.80,980
+cachebar,10,h3,96.30,280.33,980
+cachebar,10,h4,39.20,62.20,980
+cachebar,11,h1,72.30,179.34,980
+cachebar,11,h2,261.80,359.91,980
+cachebar,11,h3,95.90,283.21,980
+cachebar,11,h4,39.20,62.22,980
+cachebar,12,h1,71.75,126.01,980
+cachebar,12,h2,264.05,360.41,980
+cachebar,12,h3,96.20,286.50,980
+cachebar,12,h4,39.50,60.80,945
+cachebar,13,h1,71.90,130.03,980
+cachebar,13,h2,262.40,358.12,945
+cachebar,13,h3,96.10,287.21,980
+cachebar,13,h4,39.50,63.04,945
+cachebar,14,h1,71.60,122.22,980
+cachebar,14,h2,260.60,355.31,980
+cachebar,14,h3,96.20,294.28,945
+cachebar,14,h4,39.10,62.64,945
+cachebar,15,h1,72.15,118.02,980
+cachebar,15,h2,260.05,352.72,980
+cachebar,15,h3,96.20,282.78,945
+cachebar,15,h4,39.00,62.60,980
+cachebar,16,h1,71.70,124.91,980
+cachebar,16,h2,260.25,353.60,910
+cachebar,16,h3,96.10,274.98,945
+cachebar,16,h4,39.20,61.76,945
+cachebar,17,h1,71.20,124.28,945
+cachebar,17,h2,258.50,357.12,944
+cachebar,17,h3,96.00,282.50,945
+cachebar,17,h4,39.20,63.86,945
+cachebar,18,h1,71.40,120.26,945
+cachebar,18,h2,260.80,351.13,943
+cachebar,18,h3,96.00,279.70,945
+cachebar,18,h4,38.90,61.50,945
+cachebar,19,h1,71.90,115.92,945
+cachebar,19,h2,259.20,352.96,945
+cachebar,19,h3,96.20,277.86,945
+cachebar,19,h4,39.20,62.74,945
+cachebar,20,h1,71.80,122.76,980
+cachebar,20,h2,259.10,354.16,945
+cachebar,20,h3,95.80,280.76,945
+cachebar,20,h4,38.95,63.20,980
+cachebar,21,h1,71.30,122.60,945
+cachebar,21,h2,259.70,349.40,945
+cachebar,21,h3,96.20,273.52,980
+cachebar,21,h4,39.70,62.70,980
+cachebar,22,h1,71.70,121.36,945
+cachebar,22,h2,257.50,353.34,945
+cachebar,22,h3,96.20,279.65,980
+cachebar,22,h4,39.60,57.51,980
+cachebar,23,h1,72.00,182.54,945
+cachebar,23,h2,261.00,366.01,979
+cachebar,23,h3,96.25,278.74,980
+cachebar,23,h4,39.70,60.70,980
+nicht cachebar,00,h1,144.00,177.66,540
+nicht cachebar,00,h2,235.95,271.70,560
+nicht cachebar,00,h3,212.70,275.85,560
+nicht cachebar,00,h4,226.90,281.00,560
+nicht cachebar,01,h1,144.45,178.63,540
+nicht cachebar,01,h2,234.65,276.70,560
+nicht cachebar,01,h3,210.40,267.71,560
+nicht cachebar,01,h4,227.55,278.93,560
+nicht cachebar,02,h1,145.40,182.70,560
+nicht cachebar,02,h2,235.05,280.68,540
+nicht cachebar,02,h3,467.50,605.01,560
+nicht cachebar,02,h4,225.60,281.81,560
+nicht cachebar,03,h1,144.10,184.21,560
+nicht cachebar,03,h2,237.30,273.61,560
+nicht cachebar,03,h3,419.65,619.84,560
+nicht cachebar,03,h4,229.40,283.00,560
+nicht cachebar,04,h1,145.20,177.77,560
+nicht cachebar,04,h2,235.50,270.16,559
+nicht cachebar,04,h3,216.95,284.31,560
+nicht cachebar,04,h4,226.50,281.01,560
+nicht cachebar,05,h1,147.40,179.16,560
+nicht cachebar,05,h2,236.60,274.05,559
+nicht cachebar,05,h3,212.35,270.45,560
+nicht cachebar,05,h4,228.45,282.50,560
+nicht cachebar,06,h1,149.00,197.60,560
+nicht cachebar,06,h2,234.55,267.11,560
+nicht cachebar,06,h3,214.00,274.11,560
+nicht cachebar,06,h4,226.50,284.41,560
+nicht cachebar,07,h1,148.75,185.60,560
+nicht cachebar,07,h2,235.00,262.46,559
+nicht cachebar,07,h3,214.40,270.52,560
+nicht cachebar,07,h4,230.75,281.70,560
+nicht cachebar,08,h1,150.80,183.52,560
+nicht cachebar,08,h2,234.45,269.50,560
+nicht cachebar,08,h3,215.75,280.12,560
+nicht cachebar,08,h4,226.15,281.40,560
+nicht cachebar,09,h1,151.10,196.97,560
+nicht cachebar,09,h2,234.55,268.15,560
+nicht cachebar,09,h3,218.50,305.43,560
+nicht cachebar,09,h4,225.85,280.30,560
+nicht cachebar,10,h1,150.60,191.74,560
+nicht cachebar,10,h2,236.55,267.40,560
+nicht cachebar,10,h3,217.70,298.75,560
+nicht cachebar,10,h4,229.15,280.30,560
+nicht cachebar,11,h1,150.20,194.00,560
+nicht cachebar,11,h2,235.40,272.50,560
+nicht cachebar,11,h3,214.60,263.81,560
+nicht cachebar,11,h4,227.65,283.20,560
+nicht cachebar,12,h1,150.90,197.77,560
+nicht cachebar,12,h2,238.10,277.91,560
+nicht cachebar,12,h3,216.30,277.74,560
+nicht cachebar,12,h4,229.15,281.11,540
+nicht cachebar,13,h1,151.05,193.80,560
+nicht cachebar,13,h2,235.90,274.34,539
+nicht cachebar,13,h3,215.80,286.53,560
+nicht cachebar,13,h4,228.45,281.90,540
+nicht cachebar,14,h1,150.90,193.20,560
+nicht cachebar,14,h2,234.20,272.83,560
+nicht cachebar,14,h3,218.00,285.12,540
+nicht cachebar,14,h4,228.40,279.91,540
+nicht cachebar,15,h1,148.55,194.70,560
+nicht cachebar,15,h2,233.55,268.90,560
+nicht cachebar,15,h3,215.95,290.13,540
+nicht cachebar,15,h4,228.90,281.70,560
+nicht cachebar,16,h1,148.70,185.43,560
+nicht cachebar,16,h2,234.10,267.61,520
+nicht cachebar,16,h3,213.45,278.79,540
+nicht cachebar,16,h4,227.30,281.61,540
+nicht cachebar,17,h1,149.00,186.61,540
+nicht cachebar,17,h2,232.75,269.63,540
+nicht cachebar,17,h3,213.15,277.63,540
+nicht cachebar,17,h4,226.35,279.91,540
+nicht cachebar,18,h1,147.90,180.00,540
+nicht cachebar,18,h2,232.55,267.00,540
+nicht cachebar,18,h3,213.90,282.02,540
+nicht cachebar,18,h4,225.40,281.51,540
+nicht cachebar,19,h1,147.60,183.01,540
+nicht cachebar,19,h2,232.30,267.71,540
+nicht cachebar,19,h3,213.05,279.99,540
+nicht cachebar,19,h4,228.15,281.00,540
+nicht cachebar,20,h1,147.10,191.81,560
+nicht cachebar,20,h2,234.00,270.07,539
+nicht cachebar,20,h3,212.15,268.51,540
+nicht cachebar,20,h4,225.75,280.90,560
+nicht cachebar,21,h1,147.30,184.71,540
+nicht cachebar,21,h2,232.25,276.24,540
+nicht cachebar,21,h3,210.90,259.44,560
+nicht cachebar,21,h4,226.10,278.30,560
+nicht cachebar,22,h1,148.20,187.91,540
+nicht cachebar,22,h2,235.70,270.61,540
+nicht cachebar,22,h3,215.70,270.12,560
+nicht cachebar,22,h4,226.60,280.30,560
+nicht cachebar,23,h1,146.20,180.93,540
+nicht cachebar,23,h2,235.40,268.20,560
+nicht cachebar,23,h3,212.70,281.88,560
+nicht cachebar,23,h4,228.05,280.70,560
+Kauf-Funnel,00,h1,140.30,175.36,405
+Kauf-Funnel,00,h2,231.15,265.05,420
+Kauf-Funnel,00,h3,210.95,272.74,420
+Kauf-Funnel,00,h4,218.80,275.06,420
+Kauf-Funnel,01,h1,140.60,173.26,405
+Kauf-Funnel,01,h2,230.00,272.77,420
+Kauf-Funnel,01,h3,209.30,260.12,420
+Kauf-Funnel,01,h4,220.15,278.23,420
+Kauf-Funnel,02,h1,141.60,177.33,420
+Kauf-Funnel,02,h2,230.20,266.26,405
+Kauf-Funnel,02,h3,465.95,604.62,420
+Kauf-Funnel,02,h4,218.15,279.92,420
+Kauf-Funnel,03,h1,140.95,173.41,420
+Kauf-Funnel,03,h2,232.50,264.41,420
+Kauf-Funnel,03,h3,419.65,608.53,420
+Kauf-Funnel,03,h4,220.60,276.50,420
+Kauf-Funnel,04,h1,141.65,175.70,420
+Kauf-Funnel,04,h2,231.00,261.74,419
+Kauf-Funnel,04,h3,214.70,284.46,420
+Kauf-Funnel,04,h4,219.20,271.25,420
+Kauf-Funnel,05,h1,143.85,176.43,420
+Kauf-Funnel,05,h2,232.20,263.45,419
+Kauf-Funnel,05,h3,210.40,274.96,420
+Kauf-Funnel,05,h4,220.80,280.13,420
+Kauf-Funnel,06,h1,144.70,191.56,420
+Kauf-Funnel,06,h2,229.50,261.11,420
+Kauf-Funnel,06,h3,212.70,266.09,420
+Kauf-Funnel,06,h4,218.15,281.17,420
+Kauf-Funnel,07,h1,145.10,179.04,420
+Kauf-Funnel,07,h2,230.10,259.83,419
+Kauf-Funnel,07,h3,214.05,270.31,420
+Kauf-Funnel,07,h4,220.40,279.34,420
+Kauf-Funnel,08,h1,146.10,179.53,420
+Kauf-Funnel,08,h2,230.80,268.07,420
+Kauf-Funnel,08,h3,213.80,274.00,420
+Kauf-Funnel,08,h4,218.50,280.03,420
+Kauf-Funnel,09,h1,147.85,195.82,420
+Kauf-Funnel,09,h2,229.65,264.10,420
+Kauf-Funnel,09,h3,217.20,306.64,420
+Kauf-Funnel,09,h4,219.00,272.27,420
+Kauf-Funnel,10,h1,147.35,185.83,420
+Kauf-Funnel,10,h2,232.05,261.00,420
+Kauf-Funnel,10,h3,216.25,300.81,420
+Kauf-Funnel,10,h4,219.35,270.82,420
+Kauf-Funnel,11,h1,147.20,179.77,420
+Kauf-Funnel,11,h2,231.35,263.34,420
+Kauf-Funnel,11,h3,213.95,262.01,420
+Kauf-Funnel,11,h4,218.70,281.11,420
+Kauf-Funnel,12,h1,147.90,196.75,420
+Kauf-Funnel,12,h2,232.75,270.47,420
+Kauf-Funnel,12,h3,214.10,274.63,420
+Kauf-Funnel,12,h4,219.90,275.06,405
+Kauf-Funnel,13,h1,148.20,191.46,420
+Kauf-Funnel,13,h2,232.30,271.76,405
+Kauf-Funnel,13,h3,214.15,285.48,420
+Kauf-Funnel,13,h4,220.80,279.88,405
+Kauf-Funnel,14,h1,146.45,184.83,420
+Kauf-Funnel,14,h2,230.10,266.20,420
+Kauf-Funnel,14,h3,215.80,285.02,405
+Kauf-Funnel,14,h4,219.40,276.78,405
+Kauf-Funnel,15,h1,144.85,192.23,420
+Kauf-Funnel,15,h2,229.10,261.89,420
+Kauf-Funnel,15,h3,213.70,297.54,405
+Kauf-Funnel,15,h4,221.90,278.31,420
+Kauf-Funnel,16,h1,145.90,183.88,420
+Kauf-Funnel,16,h2,229.85,263.31,390
+Kauf-Funnel,16,h3,213.10,277.14,405
+Kauf-Funnel,16,h4,219.80,273.34,405
+Kauf-Funnel,17,h1,145.50,180.72,405
+Kauf-Funnel,17,h2,229.40,264.28,405
+Kauf-Funnel,17,h3,211.00,267.34,405
+Kauf-Funnel,17,h4,219.00,271.90,405
+Kauf-Funnel,18,h1,143.60,177.08,405
+Kauf-Funnel,18,h2,228.20,262.58,405
+Kauf-Funnel,18,h3,211.60,281.98,405
+Kauf-Funnel,18,h4,218.80,271.98,405
+Kauf-Funnel,19,h1,144.20,179.08,405
+Kauf-Funnel,19,h2,227.90,267.42,405
+Kauf-Funnel,19,h3,211.30,278.22,405
+Kauf-Funnel,19,h4,219.10,278.74,405
+Kauf-Funnel,20,h1,142.90,176.49,420
+Kauf-Funnel,20,h2,229.10,261.17,404
+Kauf-Funnel,20,h3,210.70,258.04,405
+Kauf-Funnel,20,h4,218.20,279.46,420
+Kauf-Funnel,21,h1,144.10,184.26,405
+Kauf-Funnel,21,h2,227.30,263.36,405
+Kauf-Funnel,21,h3,209.95,253.42,420
+Kauf-Funnel,21,h4,218.90,273.73,420
+Kauf-Funnel,22,h1,143.80,181.54,405
+Kauf-Funnel,22,h2,230.00,265.60,405
+Kauf-Funnel,22,h3,214.05,266.76,420
+Kauf-Funnel,22,h4,219.35,274.81,420
+Kauf-Funnel,23,h1,142.40,173.32,405
+Kauf-Funnel,23,h2,231.55,261.81,420
+Kauf-Funnel,23,h3,210.50,287.53,420
+Kauf-Funnel,23,h4,219.35,278.31,420

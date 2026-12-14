@@ -1,0 +1,10 @@
+gruppe,variante,host_key,p50_ms,p95_ms,p99_ms,max_ms,n,ueber_1s,ueber_1s_je_10k
+cachebar,mit Fenster (Hauptwert),h3,96.30,400.22,471.93,1720.90,23275,11,4.73
+cachebar,ohne 02-03 UTC (Plan),h3,96.20,297.40,455.41,1619.00,22295,9,4.04
+cachebar,"ohne 02-04 UTC (beobachtet, Nachtrag 5)",h3,96.10,281.13,340.37,1619.00,21315,6,2.81
+nicht cachebar,mit Fenster (Hauptwert),h3,216.10,456.70,598.21,3009.70,13300,29,21.80
+nicht cachebar,ohne 02-03 UTC (Plan),h3,214.90,301.50,564.57,3009.70,12740,25,19.62
+nicht cachebar,"ohne 02-04 UTC (beobachtet, Nachtrag 5)",h3,214.40,280.00,376.06,3009.70,12180,23,18.88
+Kauf-Funnel,mit Fenster (Hauptwert),h3,214.40,457.53,596.83,3009.70,9975,21,21.05
+Kauf-Funnel,ohne 02-03 UTC (Plan),h3,213.30,301.50,566.07,3009.70,9555,19,19.88
+Kauf-Funnel,"ohne 02-04 UTC (beobachtet, Nachtrag 5)",h3,212.90,278.20,396.91,3009.70,9135,18,19.70

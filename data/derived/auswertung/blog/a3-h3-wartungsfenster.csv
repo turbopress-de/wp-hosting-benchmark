@@ -1,0 +1,5 @@
+gruppe,variante,host_key,p50_ms,p95_ms,p99_ms,max_ms,n,ueber_1s,ueber_1s_je_10k
+cachebar,mit Fenster (Hauptwert),h3,95.70,309.31,456.00,5387.70,13298,9,6.77
+cachebar,ohne Fenster,h3,95.60,103.70,433.36,5387.70,12738,9,7.07
+nicht cachebar,mit Fenster (Hauptwert),h3,131.90,315.02,453.58,681.00,3325,0,0.00
+nicht cachebar,ohne Fenster,h3,131.40,160.48,436.33,681.00,3185,0,0.00

@@ -1,0 +1,5 @@
+host_key,requests_gesamt,nicht_200,nicht_200_prozent,runden_beobachtet,runden_soll,runden_fehlend
+h1,33250,0,0.00,665,665,0
+h2,33250,10,0.03,665,665,0
+h3,33250,4,0.01,665,665,0
+h4,33250,0,0.00,665,665,0

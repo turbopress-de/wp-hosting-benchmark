@@ -1,0 +1,13 @@
+ziel,gruppe,minuten,p50_ms,p95_ms,p99_ms,max_ms,n,ueber_1s,ueber_1s_je_10k,grundlage
+h3,cachebar,cron,95.90,307.79,355.67,678.70,770,0,0.00,"Nachtrag 5, nachtraegliche Erweiterung"
+h3,cachebar,uebrige,96.30,407.00,473.58,1720.90,22505,11,4.89,"Nachtrag 5, nachtraegliche Erweiterung"
+h3,nicht cachebar,cron,220.95,284.50,322.21,1192.30,440,1,22.73,"Nachtrag 5, nachtraegliche Erweiterung"
+h3,nicht cachebar,uebrige,215.90,460.02,599.04,3009.70,12860,28,21.77,"Nachtrag 5, nachtraegliche Erweiterung"
+h3,Kauf-Funnel,cron,216.20,263.74,301.59,431.60,330,0,0.00,"Nachtrag 5, nachtraegliche Erweiterung"
+h3,Kauf-Funnel,uebrige,214.30,460.70,599.00,3009.70,9645,21,21.77,"Nachtrag 5, nachtraegliche Erweiterung"
+h4,cachebar,cron,39.40,61.80,69.50,227.30,9275,0,0.00,Nachtrag 4
+h4,cachebar,uebrige,39.40,61.70,69.50,137.10,14000,0,0.00,Nachtrag 4
+h4,nicht cachebar,cron,227.00,281.60,287.30,1324.20,5300,2,3.77,Nachtrag 4
+h4,nicht cachebar,uebrige,227.60,281.30,287.40,5265.80,8000,3,3.75,Nachtrag 4
+h4,Kauf-Funnel,cron,219.10,277.63,286.70,445.40,3975,0,0.00,Nachtrag 4
+h4,Kauf-Funnel,uebrige,219.75,276.70,286.30,1251.70,6000,1,1.67,Nachtrag 4

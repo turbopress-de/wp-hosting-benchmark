@@ -1,0 +1,2 @@
+ts_iso,host_key,grund
+2026-09-29T01:35:49Z,h4,"PHP 8.5.10 -> 8.5.11 (plesk-php85, naechtliches Paket-Update des Knotens). Zeitpunkt ist der Start des neuen lsphp-Web-Prozesses, nicht der des Paket-Upgrades (01:35:45Z) — gemessen wird der Web-Pfad"

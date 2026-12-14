@@ -1,0 +1,8 @@
+filter,entfernte_zeilen
+ausserhalb_auswertungsfenster,11000
+commit_nicht_rekonstruierbar,0
+run_id_in_excluded_runs,0
+http_status_nicht_200,14
+value_ms_leer_oder_nicht_numerisch,0
+verbleibend_fuer_zeitkennzahlen,132986
+zeilen_in_datei_gesamt,144000
