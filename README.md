@@ -4,7 +4,7 @@ Messvergleich von vier Managed-WordPress-Angeboten: Code, Rohdaten,
 Auswertung und Auswertungsplan.
 
 Den Artikel zu den Ergebnissen gibt es auf
-[turbopress.de/wordpress-hosting-vergleich/](https://turbopress.de/wordpress-hosting-vergleich/).
+[turbopress.io/wordpress-hosting-vergleich/](https://turbopress.io/wordpress-hosting-vergleich/).
 
 **Offenlegung:** Den Test hat turbopress durchgeführt, und turbopress ist
 selbst einer der vier Teilnehmer (`h4`). Die drei anderen Angebote sind
